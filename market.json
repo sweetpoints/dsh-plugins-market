@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "title": {
+    "en": "sweetpoints DSH plugins",
+    "zh": "sweetpoints 插件市场"
+  },
+  "description": {
+    "en": "DeepSeek Harness bundles published by sweetpoints.",
+    "zh": "sweetpoints 发布的 DeepSeek Harness 插件合集。"
+  },
+  "metadata": {
+    "categories": {
+      "writing": {
+        "title": {
+          "en": "Writing",
+          "zh": "写作"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@sweetpoints/dsh-novel-workbench",
+      "title": {
+        "en": "Novel workbench",
+        "zh": "长篇小说工作台"
+      },
+      "description": {
+        "en": "An executable long-novel workflow: scaffold a project, audit continuity, and build a bounded chapter brief, with four tools and a loadable skill.",
+        "zh": "长篇小说的可执行工作流：建项目树、查连续性、生成定长上下文卡，含四个工具与一个可按需加载的技能。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI2LjUiIHk9IjciIHdpZHRoPSIyMyIgaGVpZ2h0PSIyMiIgcng9IjIuNiIgZmlsbD0iIzQ2NTM2RSIvPgogIDxyZWN0IHg9IjkiIHk9IjkuNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE3IiByeD0iMS4zIiBmaWxsPSIjRjJFNkNFIi8+CiAgPHJlY3QgeD0iOSIgeT0iOS41IiB3aWR0aD0iMS44IiBoZWlnaHQ9IjE3IiByeD0iMC45IiBmaWxsPSIjRDhDNDlCIi8+CiAgPHJlY3QgeD0iMTMuNiIgeT0iMTMuNCIgd2lkdGg9IjEwLjQiIGhlaWdodD0iMS40IiByeD0iMC43IiBmaWxsPSIjNUI2Qjg1Ii8+CiAgPHJlY3QgeD0iMTMuNiIgeT0iMTYuNCIgd2lkdGg9IjguMiIgaGVpZ2h0PSIxLjQiIHJ4PSIwLjciIGZpbGw9IiM1QjZCODUiLz4KICA8cmVjdCB4PSIxMy42IiB5PSIxOS40IiB3aWR0aD0iMTAuNCIgaGVpZ2h0PSIxLjQiIHJ4PSIwLjciIGZpbGw9IiM1QjZCODUiLz4KICA8cGF0aCBkPSJNMjMuNCA3aDMuMnY3LjRsLTEuNi0xLjUtMS42IDEuNVoiIGZpbGw9IiNFM0EzM0QiLz4KPC9zdmc+Cg==",
+      "author": "sweetpoints",
+      "homepage": "https://github.com/sweetpoints/dsh-novel-workbench#readme",
+      "repository": {
+        "url": "https://github.com/sweetpoints/dsh-novel-workbench"
+      },
+      "metadata": {
+        "category": "writing",
+        "keywords": [
+          "novel",
+          "writing",
+          "outline",
+          "story-bible",
+          "long-form"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795802458,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sweetpoints/dsh-novel-workbench",
+            "commit": "3c81a491a708b8273a4e944c00de00c6852ec3cb"
+          }
+        }
+      ]
+    }
+  ]
+}
