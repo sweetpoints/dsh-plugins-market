@@ -63,6 +63,15 @@
             "url": "https://github.com/sweetpoints/dsh-novel-workbench",
             "commit": "ad5049dcec008c57ad08edc058ed05823df90d8a"
           }
+        },
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1795841831,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sweetpoints/dsh-novel-workbench",
+            "commit": "ba69cc5a37b0a3fd35703549e495d0cfa6419595"
+          }
         }
       ]
     }
